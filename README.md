@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="neofetch-symbols.svg" alt="imad@saeed terminal-style profile: ASCII portrait, skills, libraries and contact details" />
+  <img src="neofetch-symbols(1).svg" alt="imad@saeed terminal-style profile: ASCII portrait, skills, libraries and contact details" />
 </p>
 
 ## HPIS: Hyper Pollution Intelligence System
