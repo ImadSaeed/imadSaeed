@@ -15,7 +15,7 @@ A multimodal AI research and development project that fuses **structured air-qua
 | Phase | Topic | Status |
 |-------|-------|--------|
 | 1 | Machine Learning | Done (~99%) |
-| 2 | NLP to Multimodal AI (Days 1-14) - **([View Repo](https://github.com/ImadSaeed/NLP-MultiModel-AI-RoadMap))** | Done | 
+| 2 | NLP to Multimodal AI (Days 1-14) - **([View Repo](https://github.com/ImadSaeed/NLP-MultiModel-AI-RoadMap)** | Done | 
 | 3 | Computer Vision (segmentation, detection) | In progress |
 | 4 | Reinforcement Learning | Planned |
 | 5 | Generative AI | Planned |
